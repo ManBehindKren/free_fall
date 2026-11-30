@@ -3,4 +3,4 @@ gravity = 9.81
 time = 5 	#seconds
 
 distance = 0.5 * gravity * time ** 2
-print(distance)
+print("after", time, "s the free fall distance on earth is", distance, "m")
