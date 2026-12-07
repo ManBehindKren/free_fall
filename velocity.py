@@ -2,6 +2,6 @@
 gravity = 9.81
 time = 2.0
 v = gravity * time
+
 print("After", time, "s a free falling object reaches", v, "m/s")
 velocity_km = v*3.6
-
