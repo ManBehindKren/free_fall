@@ -5,7 +5,7 @@ v = round(gravity * time, 2)
 
 print("After", time, "s a free falling object reaches", v, "m/s")
 
-velocity_km = v*3.6
+velocity_km = round(v*3.6, 2)
 print("Velocity in km/h:", velocity_km, "km/h")
 
 print("under Moon gravity of", gravity, "m/s2")
