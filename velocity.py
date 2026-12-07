@@ -8,4 +8,4 @@ print("After", time, "s a free falling object reaches", v, "m/s")
 velocity_km = v*3.6
 print("Velocity in km/h:", velocity_km, "km/h")
 
-print("under a gravity of", gravity, "m/s2")
+print("under Earth gravity of", gravity, "m/s2")
